@@ -1,13 +1,360 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
-  <meta charset="UTF-8">
-  <title>カリキュラム</title>
-</head>
-<body>
-  <h1>GitHub Pages カリキュラム</h1>
-  <p>VS Codeを使って公開する練習です。</p>
-  <h2>ステップ1: GitHubでリポジトリを作成</h2>
-  <p>まずはGitHubで新しいリポジトリを作ります。</p>
-</body>
+    <head>
+        <!-- ウェブページの文字エンコーディングを指定するために使用されます。 -->
+        <meta charset="UTF-8" />
+        <!-- ウェブページのビューポート（表示領域）の設定を指定します。 -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <!-- ※架空サイトのため、検索されないようにするコードです-->
+        <meta name="robots" content="noindex, nofollow" />
+        <!-- ウェブページのタイトルに使用されます。 -->
+        <title>Nova Tech</title>
+        <!-- ウェブページの簡潔な説明や概要を提供するために使用されます。 -->
+        <meta name="description" content="未来を創る最先端のIT技術を提供" />
+        <!-- モバイルブラウザが電話番号の検出やリンク化を行わないように設定しています。 -->
+        <meta name="format-detection" content="telephone=no" />
+        <!-- ファビコンを設定しています。 -->
+        <link rel="shortcut icon" href="image/favicon.ico" />
+        <!-- reset.cssは、destyleを使用しています。 -->
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/destyle.css@1.0.15/destyle.css"
+        />
+        <!-- Google Fontを読み込みます-->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans+JP:wght@100..900&display=swap"
+            rel="stylesheet"
+        />
+        <!-- スタイルシート（css）を呼び出しています -->
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+    <body class="body">
+        <!-- ここから記述します。 -->
+         <!--header-->
+         <header class="header" id="header">
+            <div class="header_inner">
+                <h1>
+                  <a href="#">
+                    <img src="./image/logo-pc.png" alt="ロゴ" class="header_logoimg">
+                  </a></h1>
+            <div>
+              <nav class="header_nav" area-label="Main Navigation">
+                <ul class="header_menu">
+                    <li class="header_list">
+                        <a href="#service" class="header_link">SERVICE</a></li>
+                    <li class="header_list">
+                        <a href="#about" class="header_link">ABOUT</a></li>
+                    <li class="header_list">
+                        <a href="#contact" class="header_link">CONTACT</a></li>
+                </ul>
+              </nav>
+            <div class="header_togglebtn">
+                <span class="header_hamburgerLine"></span>
+                <span class="header_hamburgerLine"></span>
+                <span class="header_hamburgerLine"></span>
+            </div>
+            <div class="header_mask">
+                <nav class="header_maskNav" arealabel="Main Navigation">
+                    <ul class="header_maskmenu">
+                        <li class="header_masklist">
+                            <a href="#service" class="header_masklink">SERVICE</a></li>
+                        <li class="header_masklist">
+                            <a href="#about" class="header_masklink">ABOUT</a></li>
+                        <li class="header_masklist">
+                            <a href="#contact" class="header_masklink">CONTACT</a></li>
+                        <li class="header_masklist">
+                            <a href="#" class="header_masklink">利用規約</a></li>
+                        <li class="header_masklist">
+                            <a href="#" class="header_masklink">プライバシーポリシー</a></li>
+                        <li class="header_masklist">
+                            <div class="header_maskWrap">
+                                <a href="https://x.com/" class="header_masklink-sns" target="_blank" rel="noopener noreferrer">
+                                    <img src="./image/x-img.png" alt="x">
+                                </a>
+                                <a href="https://www.instagram.com/" class="header_masklink-sns" target="_blank" rel="noopener noreferrer">
+                                    <img src="./image/insta-img.png" alt="instagram">
+                                </a>
+                            </div></li>
+                    </ul>
+                </nav>
+            </div>
+            </div>
+            </div>
+         </header>
+         <!--header-->
+         <!--main-->
+         <main class="main">
+            <section class="slide">
+                <ul class="slide_list">
+                    <li class="slide_item">
+                    <picture>
+                        <source srcset="./image/slide01.png" media="(min-width:821px)">
+                        <img src="./image/sp-slide01.png" alt="最先端のIT技術でビジネスネットワークをつなげます">
+                    </picture>
+                    </li>
+                    <li class="slide_item">
+                    <picture>
+                        <source srcset="./image/slide02.png" media="(min-width:821px)">
+                        <img src="./image/sp-slide02.png" alt="最先端のIT技術を提供します">
+                    </picture>
+                    </li>
+                    <li class="slide_item">
+                    <picture>
+                        <source srcset="./image/slide03.png" media="(min-width:821px)">
+                        <img src="./image/sp-slide03.png" alt="最先端のIT技術でお客様をサポートします">
+                    </picture>
+                    </li>
+                </ul>
+                <div class="slide_titleWrap">
+                    <p>未来を創る</p><br/>
+                    <p>最先端のIT技術を提供</p>
+                </div>
+            </section>
+            <!--support-->
+            <section class="support">
+                <div class="support_inner">
+                    <div class="support_imgWrap">
+                        <div class="support_img">
+                            <img src="./image/support01.jpg" alt="お客様の強力なパートナーであり続けます" class="js-fadeIn">
+                        </div>
+                        <div class="support_imgContainer">
+                            <div class="support_imgLeft">
+                                <img src="./image/support03.png" alt="最先端の技術と専門知識">
+                            </div>
+                            <div class="support_imgRight">
+                                <img src="./image/support04.png" alt="最先端の技術と専門知識">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="support_content">
+                        <div class="support_contentWrap">
+                            <h2 class="support_title">信頼と技術とサポート</h2>
+                            <p class="support_text">私たちは、お客様のビジネスを次のレベルへと導くため、最先端の技術と専門知識を活用しています。カスタマイズされたソリューションと信頼性の高いサポートを提供し、持続可能な成長と成功を実現します。私たちの使命は、お客様の目標を達成するための強力なパートナーであり続けることです。</p>
+                        </div>
+                        <div class="support_img">
+                            <img src="./image/support02.jpg" alt="サポートを提供します" class="js-fadeIn">
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!--section-->
+            <!--service-->
+            <section class="service" id="servie">
+                <div class="service_layout">
+                    <div class="service_inner">
+                        <div class="service_titleWrap">
+                            <h2 class="service_title u-sectionTitle">SERVICE</h2>
+                            <p class="service_titlesub u-sectionTitleSub">サービス</p>
+                        </div>
+                        <ul class="service_grid">
+                            <li class="service_griditem js-fadeIn">
+                                <div class="service_gridimg">
+                                    <img src="./image/system.png" alt="システム開発">
+                                </div>
+                                <h3 class="service_gridTitle">システム開発</h3>
+                                <p class="service_gridText">オーダーメイドのソフトウェア開発と最新技術を駆使したシステム構築を提供します。</p>
+                                <div class="service_gridBtn">
+                                    <a href="#" class="u-btn">
+                                        <p>もっと見る</p>
+                                        <img src="./image/arrow.png" alt="詳細ページへ">
+                                    </a>
+                                </div>
+                            </li>
+                            <li class="service_griditem js-fadeIn">
+                                <div class="service_gridimg">
+                                    <img src="./image/cloud.png" alt="クラウドソリューション">
+                                </div>
+                                <h3 class="service_gridTitle">クラウドソリューション</h3>
+                                <p class="service_gridText">安全で効率的なクラウド環境の提供とデータ管理、ストレージの最適化を行います。</p>
+                                <div class="service_gridBtn">
+                                    <a href="#" class="u-btn">
+                                        <p>もっと見る</p>
+                                        <img src="./image/arrow.png" alt="詳細ページへ">
+                                    </a>
+                                </div>
+                            </li>
+                            <li class="service_griditem js-fadeIn ">
+                                <div class="service_gridimg">
+                                    <img src="./image/consul.png" alt="ITコンサルティング">
+                                </div>
+                                <h3 class="service_gridTitle">ITコンサルティング</h3>
+                                <p class="service_gridText">技術的課題の解決とビジネスプロセスの最適化をサポートします</p>
+                                <div class="service_gridBtn">
+                                    <a href="#" class="u-btn">
+                                        <p>もっと見る</p>
+                                        <img src="./image/arrow.png" alt="詳細ページへ">
+                                    </a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            <!--service-->
+            <!--about-->
+            <section class="about" id="about">
+                <div class="about_layout">
+                    <div class="about_inner">
+                        <div class="about_titleWrap">
+                            <h2 class="about_title u-sectionTitle">ABOUT</h2>
+                            <p class="about_titlesub u-sectionTitleSub">私たちについて</p>
+                        </div>
+                        <div class="about_wrap">
+                            <div class="about_img js-fadeIn" >
+                                <img src="./image/about-person.jpg" alt="エンジニアとコンサルタントがチームを組み、信頼性の高いサービスを提供します。">
+                            </div>
+                        </div>
+                        <div class="about_content">
+                            <h3 class="about_contentTitle">私たちの取り組み</h3>
+                            <p class="about_contentText">私たちのミッションは、最先端のIT技術を駆使してお客様のビジネス成功をサポートすることです。経験豊富なエンジニアとコンサルタントがチームを組み、信頼性の高いサービスを提供します。</p>
+                             <div class="about_Btn">
+                                    <a href="#" class="u-btn">
+                                        <p>もっと見る</p>
+                                        <img src="./image/arrow.png" alt="詳細ページへ">
+                                    </a>
+                             </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!--about-->
+            <!--company-->
+            <section class="company">
+                <div class="company_grid">
+                    <a href="#" class="company_gridcard">
+                        <h2 class="company_gridTitle">会社理念</h2>
+                        <p class="company_gridSubTitle">PHILOSOPHY</p>
+                        <div class="company_gridArrow">
+                            <img src="./image/company-arrow.png" alt="詳細ページへ">
+                        </div>
+                    </a>
+                    <a href="#" class="company_gridcard">
+                        <h2 class="company_gridTitle">会社概要</h2>
+                        <p class="company_gridSubTitle">COMPANY</p>
+                        <div class="company_gridArrow">
+                            <img src="./image/company-arrow.png" alt="詳細ページへ">
+                        </div>
+                    </a>
+                </div>
+            </section>
+            <!--company-->
+            <!--staff-->
+            <section class="staff">
+                <div class="staff_layout">
+                    <div class="staff_inner">
+                        <div class="staff_content">
+                            <div class="staff_contentWrap">
+                              <h2 class="staff_title u-sectionTitle">STAFF</h2>
+                              <p class="staff_titlesub u-sectionTitleSub">スタッフ紹介</p>
+                              <p class="staff_text">私たちのチームは、多様なバックグラウンドと専門知識を持つプロフェッショナルで構成されています。各メンバーの紹介と役割をこちらでご覧ください。</p>
+                            </div>
+                            <div class="staff_btnwrap">
+                                <a href="#" class="u-btn">
+                                    <p>スタッフ紹介</p>
+                                    <img src="./image/arrow.png" alt="詳細ページへ">
+                                </a>
+                            </div>
+                        </div>
+                        <div class="staff_img js-fadeIn ">
+                            <img src="./image/staff-img.jpg" alt="スタッフ紹介">
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!--staff-->
+            <!--recruit-->
+            <section class="recruit">
+                <div class="recruit_layout">
+                    <div class="recruit_inner">
+                         <div class="recruit_img js-fadeIn">
+                            <img src="./image/recruit-img.png" alt="当社は常に優秀な人材を求めています">
+                        </div>
+                        <div class="recruit_content">
+                            <div class="recruit_contentWrap">
+                                <h2 class="recruit_title u-sectionTitle">RECRUIT</h2>
+                                <p class="recruit_titlesub u-sectionTitleSub">採用情報</p>
+                                <p class="recruit_text">当社は常に優秀な人材を求めています。私たちのミッションに共感し、共に未来を創りたいと考える方は、ぜひ採用情報をご覧ください。詳細な募集要項と応募方法はこちらからご確認いただけます。</p>
+                            </div>
+                            <div class="recruit_btnwrap">
+                                <a href="#" class="u-btn">
+                                    <p>採用について</p>
+                                    <img src="./image/arrow.png" alt="詳細ページへ">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!--recruit-->
+            <!--contact-->
+            <section class="contact" id="contact">
+                <div class="contact_layout">
+                    <div class="contact_inner js-fadeIn">
+                        <div class="contact_content">
+                            <p class="contact_text">お客様のニーズに合わせたオーダーメイドで最適な提供をいたします。ご不明点などお気軽にお問い合わせください。</p>
+                            <div class="contact_btnwrap">
+                                <a href="#" class="u-btn">
+                                    <p>お問い合わせ</p>
+                                    <img src="./image/arrow.png" alt="詳細ページへ">
+                                </a>
+                            </div>
+                        </div>
+                         <picture class="conatact_img">
+                             <source srcset="./image/contact-image.png" madia="(max-width:821px)">
+                            <img src="./image/contact-image-sp.png" alt="お問い合わせ" width="1041" height="721">
+                         </picture>
+                    </div>
+                </div>
+            </section>
+         </main>
+         <!--main-->
+         <button id="js-scrollTop" class="top_icon">
+            <a href="#header" class="top_iconlink">
+                <img src="./image/top_btn.png" alt="Top" width="68px" height="68px">
+            </a>
+         </button>
+
+         <!--footer-->
+         <footer class="footer">
+            <div class="footer_layout">
+                <div class="footer_inner">
+                    <div class="footer_wrapUpper">
+                        <a href="#">
+                            <img src="./image/footer-logo.png" alt="ロゴ" class="footer_logo" width="213" height="196">
+                        </a>
+                            <nav aria-label="footer_navigation">
+                                <ul class="footer_linkWrap">
+                                    <li>
+                                        <a href="#service">SERVICE</a>
+                                    </li>
+                                    <li>
+                                        <a href="#about">ABOUT</a>
+                                    </li>
+                                    <li>
+                                        <a href="#contact">CONTACT</a>
+                                    </li>
+                                </ul>
+                            </nav>
+                    </div>
+                    <div class="footer_wrapLower">
+                        <ul class="footer_ruleWrap">
+                            <li>
+                                <a href="#">利用規約</a>
+                            </li>
+                            <li>
+                                <a href="#">プライバシーポリシー</a>
+                            </li>
+                        </ul>
+                        <small class="footer_copyright">©Nova Technology.</small>
+                    </div>
+                </div>
+            </div>
+         </footer>
+
+         <!-- JSを呼び出しています -->
+        <script src="js/common.js" defer></script>
+        <script src="js/frontPage.js" defer></script>
+    </body>
 </html>
